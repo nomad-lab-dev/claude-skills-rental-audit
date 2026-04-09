@@ -1,8 +1,10 @@
-# Rental Site Audit Skill
+# Website Graphic Design & Structure Audit
 
-A Claude Code / Agent SDK skill that takes any luxury car rental, hotel, or e-commerce URL and produces **one self-contained HTML reference document** capturing every page template, the booking widget, design tokens, copy bank, and a step-by-step rebuild checklist — all in a Notion-style accordion navigation.
+A Claude Code / Agent SDK skill that takes **any website URL** and produces **one self-contained HTML reference document** capturing every page template, UI components, design tokens, copy bank, and a step-by-step rebuild checklist — all in a Notion-style accordion navigation.
 
-Built originally to clone `jocar.ge` for [Rich Cars Bangkok](https://rich-cars-bangkok.vercel.app), then reused as a pitch artifact for [Turbo Luxury Car Rental](https://turbolux-demo.vercel.app). Now reusable on any rental, hotel, or marketplace site.
+Works on any vertical: car rental, hotel, SaaS landing, agency, restaurant, e-commerce, marketplace, portfolio — if it has a frontend, this skill audits it.
+
+Built originally to clone `jocar.ge` for [Rich Cars Bangkok](https://rich-cars-bangkok.vercel.app), then reused as a pitch artifact for [Turbo Luxury Car Rental](https://turbolux-demo.vercel.app). Now open-sourced for any developer who needs to reverse-engineer a website's design and structure.
 
 ## What you get
 
@@ -23,10 +25,10 @@ For any URL you feed it, the skill produces:
 This skill is distributed via the [`skills`](https://www.npmjs.com/package/skills) CLI. Install it into your Claude Code / Copilot CLI / Codex / Cursor / Gemini agents in one command:
 
 ```bash
-npx skills add https://github.com/nomad-lab-dev/claude-skills-rental-audit --skill audit-rental-site --yes --global
+npx skills add https://github.com/nomad-lab-dev/claude-skills-rental-audit --skill website-design-structure-audit --yes --global
 ```
 
-This installs the skill at `~/.agents/skills/audit-rental-site/` (universal — works across Claude Code, Codex, Cursor, Cline, Gemini CLI, OpenCode, Warp, and 30+ other AI agents).
+This installs the skill at `~/.agents/skills/website-design-structure-audit/` (universal — works across Claude Code, Codex, Cursor, Cline, Gemini CLI, OpenCode, Warp, and 30+ other AI agents).
 
 ## Use it
 

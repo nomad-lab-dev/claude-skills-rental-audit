@@ -1,9 +1,9 @@
 ---
-name: audit-rental-site
-description: Use when the user asks to audit, snapshot, document, or reverse-engineer the structure of any car rental, hotel, or marketplace website. Crawls every unique page template via Playwright, captures screenshots, and compiles a single self-contained HTML reference document with sidebar TOC, Notion-style accordion navigation, design tokens, UX patterns, copy bank, and a rebuild checklist. Output is a portable .html file that can be sent to clients as a pitch artifact or stored as a reference template for replication.
+name: website-design-structure-audit
+description: Use when the user asks to audit, snapshot, document, or reverse-engineer the graphic design, UX structure, or visual identity of ANY website — car rental, hotel, marketplace, SaaS, agency, restaurant, e-commerce, portfolio, etc. Crawls every unique page template via Playwright, captures screenshots, and compiles a single self-contained HTML reference document with sidebar TOC, Notion-style accordion navigation, design tokens, UX patterns, copy bank, and a rebuild checklist. Output is a portable .html file that can be sent to clients as a pitch artifact or stored as a reference template for replication.
 ---
 
-# Audit any rental / e-commerce site into a single HTML reference doc
+# Audit any website's graphic design & structure into a single HTML reference doc
 
 You are auditing a third-party website to produce **one self-contained HTML document** that captures the full UX, structure, and design tokens — so the experience can be cloned page-for-page on a new client site later.
 
