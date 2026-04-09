@@ -2,9 +2,9 @@
 
 A Claude Code / Agent SDK skill that takes **any website URL** and produces **one self-contained HTML reference document** capturing every page template, UI components, design tokens, copy bank, and a step-by-step rebuild checklist — all in a Notion-style accordion navigation.
 
-Works on any vertical: car rental, hotel, SaaS landing, agency, restaurant, e-commerce, marketplace, portfolio — if it has a frontend, this skill audits it.
+Works on **any vertical**: SaaS landing page, agency site, hotel, car rental, restaurant, e-commerce, marketplace, portfolio — if it has a frontend, this skill audits it.
 
-Built originally to clone `jocar.ge` for [Rich Cars Bangkok](https://rich-cars-bangkok.vercel.app), then reused as a pitch artifact for [Turbo Luxury Car Rental](https://turbolux-demo.vercel.app). Now open-sourced for any developer who needs to reverse-engineer a website's design and structure.
+Give it a URL. Get back a portable HTML document you can email to a client, pin in a project, or reference 6 months later when building a competitor clone.
 
 ## What you get
 
@@ -25,7 +25,7 @@ For any URL you feed it, the skill produces:
 This skill is distributed via the [`skills`](https://www.npmjs.com/package/skills) CLI. Install it into your Claude Code / Copilot CLI / Codex / Cursor / Gemini agents in one command:
 
 ```bash
-npx skills add https://github.com/nomad-lab-dev/claude-skills-rental-audit --skill website-design-structure-audit --yes --global
+npx skills add https://github.com/nomad-lab-dev/website-audit-skill --skill website-design-structure-audit --yes --global
 ```
 
 This installs the skill at `~/.agents/skills/website-design-structure-audit/` (universal — works across Claude Code, Codex, Cursor, Cline, Gemini CLI, OpenCode, Warp, and 30+ other AI agents).
@@ -35,7 +35,7 @@ This installs the skill at `~/.agents/skills/website-design-structure-audit/` (u
 After installing, just ask your agent to audit any rental/hotel/marketplace site:
 
 ```
-audit https://luxuria.com and save it to ~/Desktop/luxuria-audit/
+audit https://linear.app and save it to ~/Desktop/linear-audit/
 ```
 
 The agent will:
@@ -63,7 +63,7 @@ If your agent doesn't have Playwright or Chrome DevTools tools, the skill will s
 The skill enforces these quality bars in the prompt:
 
 - ✅ Capture **every modal/sheet state**, not just routed pages (filter sheets, login modals, contact popups are easy to miss but critical)
-- ✅ **Booking widget pixel-perfect** — every field, label, button, dropdown
+- ✅ **Interactive components pixel-perfect** — booking widgets, pricing calculators, filter panels — every field, label, button, dropdown
 - ✅ **Real hex codes** from inspected CSS, never invented values
 - ✅ **Copy bank** — raw taglines and button labels you can clone
 - ✅ **30-step rebuild checklist** so a developer can recreate the site sequentially
@@ -107,6 +107,6 @@ MIT — use it, fork it, customise it for your own audit pipeline.
 ## Author
 
 Built by [Nicolas Lucchetta](https://nicolas.nomad-lab.io) at [NomadLab](https://nomad-lab.io).
-Part of a larger pipeline of [Claude Code skills](https://github.com/nomad-lab-dev) for solo founders building AI SaaS.
+Part of a growing collection of [open-source Claude Code skills](https://github.com/nomad-lab-dev) for developers and solo founders.
 
 If this saves you a week of audit work, consider starring the repo or sending a thank-you on [LinkedIn](https://www.linkedin.com/in/nicolaslucchetta/).
